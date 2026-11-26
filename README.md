@@ -4,7 +4,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Luka2Lkay&&style=flat-square" />
 
-- 🔭 I’m currently working on UbuntuBlog
+- 🔭 I’m currently working on NextRole
 - 📫 How to reach me: https://www.linkedin.com/in/lukhanyo-matshebelele/
 - ⚡ Fun fact: "Hello World!" is a Gen Xer
 
