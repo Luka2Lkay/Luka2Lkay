@@ -1,7 +1,3 @@
-## Hi👋, I'm Lukhanyo Matshebelele
-
-#### Software Engineer | Combining Full-Stack Expertise with AI-Driven Development
-
 <img src="https://komarev.com/ghpvc/?username=Luka2Lkay&&style=flat-square" />
 
 - 🔭 I’m currently working on NextRole
