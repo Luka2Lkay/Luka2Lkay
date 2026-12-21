@@ -14,7 +14,6 @@
 
 ### :round_pushpin: My Skills
 
-```html
 <div align="left">
   <a href="https://nextjs.org/" target="_blank">
     <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs-original-wordmark.svg" alt="Next.js" height="50" />
@@ -38,4 +37,3 @@
     <img style="margin: 10px" src="https://learn.microsoft.com/en-us/dotnet/media/logo_csharp.png" alt="C#" height="50" />
   </a>
 </div>
-```
